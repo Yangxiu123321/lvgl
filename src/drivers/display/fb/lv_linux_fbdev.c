@@ -360,6 +360,10 @@ static void flush_cb(lv_display_t * disp, const lv_area_t * area, uint8_t * colo
         }
     }
 
+    if (ioctl(dsc->fbfd, FBIOPAN_DISPLAY, &(dsc->vinfo)) < 0) {
+            perror("FBIOPAN_DISPLAY failed!\n");
+    }
+
     lv_display_flush_ready(disp);
 }
 
