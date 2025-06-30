@@ -206,7 +206,7 @@ void lv_linux_fbdev_set_file(lv_display_t * disp, const char * file)
             lv_display_set_color_format(disp, LV_COLOR_FORMAT_RGB888);
             break;
         case 32:
-            lv_display_set_color_format(disp, LV_COLOR_FORMAT_XRGB8888);
+            lv_display_set_color_format(disp, LV_COLOR_FORMAT_ARGB8888);
             break;
         default:
             LV_LOG_WARN("Not supported color format (%d bits)", dsc->vinfo.bits_per_pixel);
